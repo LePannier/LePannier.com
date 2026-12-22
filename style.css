@@ -547,6 +547,19 @@ a {
     z-index: 2;
 }
 
+/* App screenshot in front of the web screens */
+.screen-phone {
+    right: 3%;
+    bottom: 0;
+    width: 27%;
+    z-index: 3;
+    border: var(--border-width) solid var(--black);
+    border-radius: 22px;
+    box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--black);
+    transform: rotate(4deg);
+}
+
+.work-card:hover .screen-phone { transform: rotate(6deg) translateY(-3%); }
 .work-card:hover .screen-back { transform: rotate(5deg) translate(2%, -2%); }
 .work-card:hover .screen-middle { transform: rotate(-3deg) translateX(3%); }
 
@@ -640,6 +653,12 @@ a {
     }
     .screen {
         width: 86%;
+    }
+    .screen-phone {
+        width: 30%;
+        border-width: 3px;
+        border-radius: 14px;
+        box-shadow: none;
     }
     .phone {
         border-width: 3px;
